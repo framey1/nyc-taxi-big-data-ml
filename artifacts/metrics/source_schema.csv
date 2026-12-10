@@ -1,0 +1,20 @@
+﻿Признак,Тип данных,Допускает NULL,Описание
+VendorID,bigint,True,Идентификатор поставщика данных
+tpep_pickup_datetime,timestamp_ntz,True,Дата и время начала поездки
+tpep_dropoff_datetime,timestamp_ntz,True,Дата и время окончания поездки
+passenger_count,double,True,Количество пассажиров
+trip_distance,double,True,Расстояние поездки в милях
+RatecodeID,double,True,Код тарифа
+store_and_fwd_flag,string,True,Признак отложенной передачи данных
+PULocationID,bigint,True,Идентификатор района посадки
+DOLocationID,bigint,True,Идентификатор района высадки
+payment_type,bigint,True,Способ оплаты
+fare_amount,double,True,Стоимость поездки по счётчику
+extra,double,True,Дополнительные начисления
+mta_tax,double,True,Транспортный налог
+tip_amount,double,True,Сумма чаевых
+tolls_amount,double,True,Плата за проезд по платным дорогам
+improvement_surcharge,double,True,Дополнительный сбор
+total_amount,double,True,Общая начисленная стоимость
+congestion_surcharge,double,True,Сбор за дорожную загруженность
+Airport_fee,double,True,Аэропортовый сбор
