@@ -1,0 +1,39 @@
+# Виртуальное окружение
+.venv/
+venv/
+
+# Кеш Python
+__pycache__/
+*.pyc
+
+# Временные файлы Jupyter
+.ipynb_checkpoints/
+
+# Исходные и обработанные данные
+data/raw/
+data/interim/
+data/processed/
+
+# Обученные модели
+artifacts/models/
+
+# Временные файлы Spark
+spark-warehouse/
+spark-events/
+metastore_db/
+derby.log
+
+# Настройки среды разработки
+.vscode/
+
+# Конфиденциальные данные
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Системные файлы
+.DS_Store
+Thumbs.db
