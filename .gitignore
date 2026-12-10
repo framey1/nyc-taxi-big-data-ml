@@ -14,8 +14,11 @@ data/raw/
 data/interim/
 data/processed/
 
-# Обученные модели
-artifacts/models/
+# Обученные модели хранятся локально
+artifacts/models/*
+
+# Сохранение структуры каталога моделей
+!artifacts/models/.gitkeep
 
 # Временные файлы Spark
 spark-warehouse/
